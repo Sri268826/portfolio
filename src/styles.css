@@ -1,0 +1,36 @@
+:root{
+  --bg: #0f172a;
+  --card:#0b1220;
+  --accent:#7c3aed;
+  --accent-2:#06b6d4;
+  --muted:rgba(230,238,248,0.8);
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;background:linear-gradient(180deg,var(--bg),#071025);color:var(--muted);}
+.container{width:100%;max-width:1000px;margin:0 auto;padding:28px}
+.site-header{position:sticky;top:0;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);backdrop-filter:blur(6px);z-index:40}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.brand{margin:0;color:white;font-weight:700}
+.nav a{color:var(--muted);text-decoration:none;margin-left:18px}
+.hero{padding:80px 0 40px}
+.hero-title{font-size:2.2rem;color:white;margin:0 0 8px;animation:slideUp .7s ease both}
+.hero-sub{margin:0 0 18px;color:rgba(230,238,248,0.85)}
+.hero-actions{display:flex;gap:12px}
+.btn{display:inline-block;padding:10px 16px;border-radius:10px;border:0;cursor:pointer;text-decoration:none}
+.btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#fff;font-weight:700;box-shadow:0 8px 24px rgba(7,12,38,0.6);transform:translateY(0);transition:transform .15s ease}
+.btn.primary:hover{transform:translateY(-4px)}
+.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+.about{padding:36px 0}
+.projects{padding:36px 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);box-shadow:0 8px 30px rgba(2,6,23,0.6);transition:transform .2s ease}
+.card:hover{transform:translateY(-8px)}
+.contact{padding:36px 0}
+.contact-form{display:flex;flex-direction:column;gap:12px;max-width:520px}
+.contact-form input,.contact-form textarea{padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--muted)}
+.site-footer{padding:18px 0;text-align:center;color:rgba(230,238,248,0.6)}
+.status{margin-top:12px;color:var(--accent-2)}
+@media(max-width:840px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.header-inner{padding:0 10px}.hero{padding:48px 0}.hero-title{font-size:1.6rem}}
+@keyframes slideUp{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}

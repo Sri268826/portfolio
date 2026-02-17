@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <h1 class="brand">Srivishnu</h1>
+        <nav class="nav">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h2 class="hero-title">Hi, I'm Srivishnu</h2>
+          <p class="hero-sub">A passionate developer building beautiful and usable web experiences.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#projects">See projects</a>
+            <a class="btn ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="container about">
+        <h3>About Me</h3>
+        <p>I'm a web developer focused on creating performant, accessible, and engaging user experiences. I enjoy working with modern JavaScript, CSS, and static site tooling.</p>
+      </section>
+
+      <section id="projects" class="container projects">
+        <h3>Selected Projects</h3>
+        <div class="grid">
+          <article class="card">
+            <h4>Static React Demo</h4>
+            <p>Minimal static React app using CDN & Babel. <a href="../static-react-app/index.html">View demo</a></p>
+          </article>
+          <article class="card">
+            <h4>Portfolio Site</h4>
+            <p>This very portfolio site — static, responsive, and animated.</p>
+          </article>
+          <article class="card">
+            <h4>Project Placeholder</h4>
+            <p>Add your project details here.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="container contact">
+        <h3>Contact</h3>
+        <p>Want to work together? Send me a message:</p>
+        <form id="contactForm" class="contact-form" onsubmit="sendMessage(event)">
+          <input type="text" id="name" placeholder="Your name" required />
+          <input type="email" id="email" placeholder="Your email" required />
+          <textarea id="message" placeholder="Message" rows="5" required></textarea>
+          <button class="btn primary" type="submit">Send</button>
+        </form>
+        <p id="status" class="status"></p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">© <span id="year"></span> Srivishnu — Built with care.</div>
+    </footer>
+
+    <script src="./src/app.js"></script>
+  </body>
+</html>
